@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  /* Light mode */
+  body {
+    @apply bg-softgray text-slateblue;
+  }
+
+  /* Dark mode */
+  .dark body {
+    @apply bg-slateblue text-softgray;
+  }
+
+  section {
+    scroll-margin-top: 92px;
+  }
+}
+
+@layer components {
+  /* Signature logo font class (Navbar এ লাগবে) */
+  .signature-logo {
+    font-family: "Allura", cursive;
+    font-weight: 400;
+    line-height: 1;
+  }
+}
